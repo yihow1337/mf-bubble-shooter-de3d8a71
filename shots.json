@@ -1,0 +1,6 @@
+[
+  { "name": "1-gameplay-action.jpg", "query": "?shot=action&seed=2026", "shows": "Arc Ladder mid-run: chain burst, floating combo scores, double-bank predictive laser with a POP x13 target ring" },
+  { "name": "2-powerup-chain.jpg", "query": "?shot=chain&seed=2026", "shows": "Aurora Crown: a Fusion Bomb detonating, 37 orbs cleared and 15 avalanching out of the tube" },
+  { "name": "3-level-select.jpg", "query": "?shot=levels&seed=2026", "shows": "stage select over the live reactor, with star ratings and best scores" },
+  { "name": "4-stage-clear.jpg", "query": "?shot=clear&seed=2026", "shows": "Dawn Lattice cleared in eight shots: three stars, score breakdown, confetti" }
+]

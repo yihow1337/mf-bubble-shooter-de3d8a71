@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRISM POP: Aurora Reactor</title>
+<meta name="description" content="An original arcade bubble shooter: bank glass orbs off a reactor wall, match three, and cut the lattice loose before it breaches.">
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #04060f;
+    color: #f4f8ff;
+    font-family: system-ui, "Segoe UI", "DejaVu Sans", Verdana, sans-serif;
+  }
+  #reactor {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    cursor: crosshair;
+    touch-action: none;
+  }
+  /* Announced by screen readers, never shown: the running state of the reactor. */
+  #status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="reactor" aria-label="PRISM POP: Aurora Reactor. Move the mouse to aim the orb cannon, click to fire, and match three or more orbs of a colour to clear the lattice."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
